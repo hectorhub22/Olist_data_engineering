@@ -2,10 +2,10 @@
 logs/
 
 # Datos y Bases de Datos
-data/**
-!data/.gitkeep
-!data/README.md
+# Permitimos los archivos CSV del dataset
+!data/*.csv
 metabase-data/
+data/postgres/
 
 # Python
 __pycache__/
